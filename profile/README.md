@@ -61,8 +61,7 @@ Former professional projects that became publicly available:
 
 ## 📫 Contact
 
-* **LinkedIn:** linkedin.com/in/drnow
-* **Bitbucket:** bitbucket.org/marcin-nowak-codes
+* **LinkedIn:** [linkedin.com/in/drnow](https://linkedin.com/in/drnow)
 
 ---
 
