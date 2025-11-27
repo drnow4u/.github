@@ -9,7 +9,7 @@ I build scalable backend systems, data-driven applications, and cloud‑native s
 ## 🚀 About Me
 
 * 🔧 Experienced in **Java**, **Spring Boot**, **distributed systems**, and **event-driven architectures**
-* ☁️ Skilled with **Docker**, **Kubernetes**, **Helm**, **AWS**, and full **CI/CD automation**
+* ☁️ Skilled with **Docker**, **Kubernetes**, **Helm**, and full **CI/CD automation**
 * 📊 Time-series modelling and data engineering enthusiast
 * 🛠 Builder of **TeCaSer**, my end‑to‑end platform for vehicle fleet management
 * 🎓 PhD in Mechatronics, Robotics, and Automation Engineering
@@ -20,7 +20,7 @@ I build scalable backend systems, data-driven applications, and cloud‑native s
 
 **Languages:** Java, JavaScript/TypeScript, Python, SQL
 
-**Backend:** Spring Boot, JEE, Hibernate, Kafka, Cassandra, Redis, PostgreSQL, Oracle
+**Backend:** Spring Boot, Hibernate, Kafka, Cassandra, Redis, PostgreSQL, Oracle
 
 **DevOps:** Docker, Kubernetes, Helm, GitLab CI/CD, Prometheus, Grafana, ELK Stack
 
@@ -28,7 +28,7 @@ I build scalable backend systems, data-driven applications, and cloud‑native s
 
 **Frontend & Mobile:** React, React Native, Expo
 
-**Tools:** IntelliJ, Git, Jira, Confluence, Maven, Gradle
+**Tools:** IntelliJ, Git, Jira, Confluence, Maven
 
 ---
 
@@ -38,14 +38,18 @@ I build scalable backend systems, data-driven applications, and cloud‑native s
 
 Former professional projects that became publicly available:
 
-* [yts-credit-scoring-app](https://github.com/drnow4u/yts-credit-scoring-app) – credit scoring based on PSD2 transaction data
-* [providers](https://github.com/drnow4u/providers)
-* [bespoke-providers](https://github.com/drnow4u/bespoke-providers) – PSD2 connection to banks (AIS/PIS)
-* [providers-commons](https://github.com/drnow4u/providers-commons)
+* [yts-credit-scoring-app](https://github.com/drnow4u/yts-credit-scoring-app) – credit scoring based on open banking PSD2 transaction data
+* [providers](https://github.com/drnow4u/providers) - core open banking connection service
+* [bespoke-providers](https://github.com/drnow4u/bespoke-providers) – PSD2 and open banking connections (AIS/PIS)
+* [providers-commons](https://github.com/drnow4u/providers-commons) - common interfaces and functions for open banking connections
+
+### 🎨 Portfolio Project
+
+For portfolio project please contact me on LinkedIn.
 
 ### 🛠 Personal Open Source
 
-* [OWASP Wrong Secrets](https://github.com/drnow4u/wrongsecrets)
+* [OWASP WrongSecrets](https://github.com/OWASP/wrongsecrets) - The game application about real life examples of how to not store secrets in your software.
 
 ### 🎓 Learning Projects
 
